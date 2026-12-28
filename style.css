@@ -1,0 +1,364 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #2e7d32;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("https://www.landgold-fresh.at/userupload/editorupload/files/images/Headers/header_2000x570_kontakt_neu.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+/* Seção inicial */
+
+#inicio {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Cards da tela inicial */
+
+#atividades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#atividades h2 {
+    width: 100%;
+    text-align: center;
+}
+
+article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#atividades article {
+    flex: 1 1 280px;
+    max-width: 350px;
+}
+
+article p {
+    margin-bottom: 15px;
+}
+
+/* Imagens dos cards */
+
+article img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Botões */
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+/* Seção de exercícios em casa */
+
+#exercicios {
+    text-align: center;
+}
+
+#exercicios > p {
+    margin-bottom: 25px;
+}
+
+/* Exercícios organizados verticalmente */
+
+.lista-exercicios {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista-exercicios article {
+    width: 100%;
+    max-width: none;
+}
+
+/* Tamanho dos GIFs */
+
+#exercicios article img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Recomendações do circuito */
+
+.recomendacoes {
+    background-color: #e8f5e9;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.recomendacoes ul {
+    padding-left: 25px;
+}
+
+/* Botão de voltar ao início */
+
+.area-voltar {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+/* Sobre o projeto */
+
+#sobre {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #2e7d32;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("https://images.unsplash.com/flagged/photo-1552863047-1dd55fb6f8fa?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* Responsividade para celulares */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+    #atividades {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #atividades article {
+        width: 100%;
+    }
+
+    .lista-exercicios article {
+        width: 100%;
+    }
+
+}
+
+/* Ocultar as seções inativas */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* Organização dos cards */
+
+.lista-habitos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista-habitos article {
+    width: 100%;
+    max-width: none;
+}
+
+/* Seção de combate ao sedentarismo */
+
+#sedentarismo {
+    text-align: center;
+}
+
+#sedentarismo > p {
+    margin-bottom: 25px;
+}
+
+/* Organização dos cards */
+
+.lista-habitos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista-habitos article {
+    width: 100%;
+    max-width: none;
+}
+
+/* Padrão das imagens do sedentarismo */
+
+#sedentarismo article img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 400px;
+    aspect-ratio: auto;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Padrão das imagens do sedentarismo e alimentação */
+
+#sedentarismo article img,
+#alimentacao article img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 400px;
+    aspect-ratio: auto;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Seção de alimentação saudável */
+
+#alimentacao {
+    text-align: center;
+}
+
+#alimentacao > p {
+    margin-bottom: 25px;
+}
+
+
+/* Seção de feedback */
+
+#feedback {
+    text-align: center;
+}
+
+#feedback > p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* Área do formulário */
+
+.formulario-feedback {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulário do Google Forms */
+
+.formulario-feedback iframe {
+    display: block;
+    width: 100%;
+    height: 1279px;
+    border: none;
+    margin: 0 auto;
+}
+
+/* Responsividade do formulário */
+
+@media (max-width: 600px) {
+
+    .formulario-feedback {
+        padding: 5px;
+    }
+
+    .formulario-feedback iframe {
+        height: 1500px;
+    }
+
+}
